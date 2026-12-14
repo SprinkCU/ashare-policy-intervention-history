@@ -1,0 +1,5254 @@
+{
+  "E19980611-01": {
+    "announce_date": "1998-06-11",
+    "announce_timing": "unknown",
+    "reaction_day_0": "1998-06-12",
+    "baseline_date": "1998-06-11",
+    "baseline_close": 1347.677,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.781544+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "1998-06-12",
+        "end_close": 1383.388,
+        "reason": null
+      },
+      "5": {
+        "end_date": "1998-06-18",
+        "end_close": 1370.685,
+        "reason": null
+      },
+      "20": {
+        "end_date": "1998-07-09",
+        "end_close": 1343.232,
+        "reason": null
+      },
+      "60": {
+        "end_date": "1998-09-03",
+        "end_close": 1147.197,
+        "reason": null
+      },
+      "120": {
+        "end_date": "1998-11-30",
+        "end_close": 1247.417,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0265,
+    "csi300_ret_d1": null,
+    "ret_d5": 0.0171,
+    "csi300_ret_d5": null,
+    "ret_d20": -0.0033,
+    "csi300_ret_d20": null,
+    "ret_d60": -0.1488,
+    "csi300_ret_d60": null,
+    "ret_d120": -0.0744,
+    "csi300_ret_d120": null
+  },
+  "E19990615-01": {
+    "announce_date": "1999-06-15",
+    "announce_timing": "unknown",
+    "reaction_day_0": "1999-06-16",
+    "baseline_date": "1999-06-15",
+    "baseline_close": 1387.592,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.781544+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "1999-06-16",
+        "end_close": 1460.168,
+        "reason": null
+      },
+      "5": {
+        "end_date": "1999-06-22",
+        "end_close": 1564.444,
+        "reason": null
+      },
+      "20": {
+        "end_date": "1999-07-13",
+        "end_close": 1524.821,
+        "reason": null
+      },
+      "60": {
+        "end_date": "1999-09-07",
+        "end_close": 1562.794,
+        "reason": null
+      },
+      "120": {
+        "end_date": "1999-12-07",
+        "end_close": 1428.261,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0523,
+    "csi300_ret_d1": null,
+    "ret_d5": 0.1275,
+    "csi300_ret_d5": null,
+    "ret_d20": 0.0989,
+    "csi300_ret_d20": null,
+    "ret_d60": 0.1263,
+    "csi300_ret_d60": null,
+    "ret_d120": 0.0293,
+    "csi300_ret_d120": null
+  },
+  "E19990908-01": {
+    "announce_date": "1999-09-08",
+    "announce_timing": "unknown",
+    "reaction_day_0": "1999-09-09",
+    "baseline_date": "1999-09-08",
+    "baseline_close": 1571.598,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.781544+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "1999-09-09",
+        "end_close": 1675.122,
+        "reason": null
+      },
+      "5": {
+        "end_date": "1999-09-15",
+        "end_close": 1662.803,
+        "reason": null
+      },
+      "20": {
+        "end_date": "1999-10-13",
+        "end_close": 1507.422,
+        "reason": null
+      },
+      "60": {
+        "end_date": "1999-12-08",
+        "end_close": 1424.848,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2000-03-20",
+        "end_close": 1699.248,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0659,
+    "csi300_ret_d1": null,
+    "ret_d5": 0.058,
+    "csi300_ret_d5": null,
+    "ret_d20": -0.0408,
+    "csi300_ret_d20": null,
+    "ret_d60": -0.0934,
+    "csi300_ret_d60": null,
+    "ret_d120": 0.0812,
+    "csi300_ret_d120": null
+  },
+  "E20011022-01": {
+    "announce_date": "2001-10-22",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2001-10-23",
+    "baseline_date": "2001-10-22",
+    "baseline_close": 1520.669,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20011115-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.781544+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2001-10-23",
+        "end_close": 1670.562,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2001-10-29",
+        "end_close": 1700.477,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2001-11-19",
+        "end_close": 1669.894,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2002-01-17",
+        "end_close": 1419.519,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2002-04-25",
+        "end_close": 1615.919,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0986,
+    "csi300_ret_d1": null,
+    "ret_d5": 0.1182,
+    "csi300_ret_d5": null,
+    "ret_d20": 0.0981,
+    "csi300_ret_d20": null,
+    "ret_d60": -0.0665,
+    "csi300_ret_d60": null,
+    "ret_d120": 0.0626,
+    "csi300_ret_d120": null
+  },
+  "E20011115-01": {
+    "announce_date": "2001-11-15",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2001-11-16",
+    "baseline_date": "2001-11-15",
+    "baseline_close": 1621.344,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20011022-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.781544+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2001-11-16",
+        "end_close": 1646.763,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2001-11-22",
+        "end_close": 1715.813,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2001-12-13",
+        "end_close": 1688.013,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2002-02-26",
+        "end_close": 1531.43,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2002-05-28",
+        "end_close": 1558.524,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0157,
+    "csi300_ret_d1": null,
+    "ret_d5": 0.0583,
+    "csi300_ret_d5": null,
+    "ret_d20": 0.0411,
+    "csi300_ret_d20": null,
+    "ret_d60": -0.0555,
+    "csi300_ret_d60": null,
+    "ret_d120": -0.0387,
+    "csi300_ret_d120": null
+  },
+  "E20020623-01": {
+    "announce_date": "2002-06-23",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2002-06-24",
+    "baseline_date": "2002-06-21",
+    "baseline_close": 1562.722,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.781544+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2002-06-24",
+        "end_close": 1707.313,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2002-06-28",
+        "end_close": 1732.755,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2002-07-19",
+        "end_close": 1713.861,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2002-09-13",
+        "end_close": 1625.759,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2002-12-16",
+        "end_close": 1408.515,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0925,
+    "csi300_ret_d1": 0.0939,
+    "ret_d5": 0.1088,
+    "csi300_ret_d5": 0.1107,
+    "ret_d20": 0.0967,
+    "csi300_ret_d20": 0.089,
+    "ret_d60": 0.0403,
+    "csi300_ret_d60": 0.0258,
+    "ret_d120": -0.0987,
+    "csi300_ret_d120": -0.1141
+  },
+  "E20040201-01": {
+    "announce_date": "2004-02-01",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2004-02-02",
+    "baseline_date": "2004-01-30",
+    "baseline_close": 1590.729,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.781544+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2004-02-02",
+        "end_close": 1623.88,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2004-02-06",
+        "end_close": 1679.193,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2004-02-27",
+        "end_close": 1675.067,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2004-04-23",
+        "end_close": 1635.501,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2004-07-23",
+        "end_close": 1407.396,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0208,
+    "csi300_ret_d1": 0.0202,
+    "ret_d5": 0.0556,
+    "csi300_ret_d5": 0.0514,
+    "ret_d20": 0.053,
+    "csi300_ret_d20": 0.0548,
+    "ret_d60": 0.0281,
+    "csi300_ret_d60": -0.0039,
+    "ret_d120": -0.1153,
+    "csi300_ret_d120": -0.1403
+  },
+  "E20050123-01": {
+    "announce_date": "2005-01-23",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2005-01-24",
+    "baseline_date": "2005-01-21",
+    "baseline_close": 1234.476,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20050215-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.781544+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2005-01-24",
+        "end_close": 1255.777,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2005-01-28",
+        "end_close": 1213.673,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2005-03-01",
+        "end_close": 1303.412,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2005-04-26",
+        "end_close": 1165.335,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2005-07-26",
+        "end_close": 1072.807,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0173,
+    "csi300_ret_d1": 0.0158,
+    "ret_d5": -0.0169,
+    "csi300_ret_d5": -0.0136,
+    "ret_d20": 0.0558,
+    "csi300_ret_d20": 0.0543,
+    "ret_d60": -0.056,
+    "csi300_ret_d60": -0.0463,
+    "ret_d120": -0.131,
+    "csi300_ret_d120": -0.108
+  },
+  "E20050215-01": {
+    "announce_date": "2005-02-15",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2005-02-16",
+    "baseline_date": "2005-02-04",
+    "baseline_close": 1269.004,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20050123-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.782542+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2005-02-16",
+        "end_close": 1278.88,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2005-02-22",
+        "end_close": 1309.277,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2005-03-15",
+        "end_close": 1269.144,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2005-05-17",
+        "end_close": 1099.64,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2005-08-09",
+        "end_close": 1152.534,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0078,
+    "csi300_ret_d1": 0.0066,
+    "ret_d5": 0.0317,
+    "csi300_ret_d5": 0.0294,
+    "ret_d20": 0.0001,
+    "csi300_ret_d20": -0.0033,
+    "ret_d60": -0.1335,
+    "csi300_ret_d60": -0.1332,
+    "ret_d120": -0.0918,
+    "csi300_ret_d120": -0.0824
+  },
+  "E20050429-01": {
+    "announce_date": "2005-04-29",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2005-05-09",
+    "baseline_date": "2005-04-29",
+    "baseline_close": 1159.146,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.782542+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2005-05-09",
+        "end_close": 1130.835,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2005-05-13",
+        "end_close": 1107.627,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2005-06-03",
+        "end_close": 1013.637,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2005-07-29",
+        "end_close": 1083.033,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2005-10-28",
+        "end_close": 1080.867,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": -0.0244,
+    "csi300_ret_d1": -0.0249,
+    "ret_d5": -0.0444,
+    "csi300_ret_d5": -0.0481,
+    "ret_d20": -0.1255,
+    "csi300_ret_d20": -0.1227,
+    "ret_d60": -0.0657,
+    "csi300_ret_d60": -0.0474,
+    "ret_d120": -0.0675,
+    "csi300_ret_d120": -0.0694
+  },
+  "E20060517-01": {
+    "announce_date": "2006-05-17",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2006-05-18",
+    "baseline_date": "2006-05-17",
+    "baseline_close": 1625.146,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.782542+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2006-05-18",
+        "end_close": 1617.281,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2006-05-24",
+        "end_close": 1590.924,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2006-06-14",
+        "end_close": 1531.327,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2006-08-09",
+        "end_close": 1578.566,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2006-11-08",
+        "end_close": 1866.817,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": -0.0048,
+    "csi300_ret_d1": -0.0032,
+    "ret_d5": -0.0211,
+    "csi300_ret_d5": -0.0204,
+    "ret_d20": -0.0577,
+    "csi300_ret_d20": -0.0387,
+    "ret_d60": -0.0287,
+    "csi300_ret_d60": -0.0631,
+    "ret_d120": 0.1487,
+    "csi300_ret_d120": 0.1218
+  },
+  "E20080423-01": {
+    "announce_date": "2008-04-23",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2008-04-24",
+    "baseline_date": "2008-04-23",
+    "baseline_close": 3278.33,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.782542+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2008-04-24",
+        "end_close": 3583.028,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2008-04-30",
+        "end_close": 3693.106,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2008-05-23",
+        "end_close": 3473.091,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2008-07-21",
+        "end_close": 2861.418,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2008-10-21",
+        "end_close": 1958.529,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0929,
+    "csi300_ret_d1": 0.0929,
+    "ret_d5": 0.1265,
+    "csi300_ret_d5": 0.1463,
+    "ret_d20": 0.0594,
+    "csi300_ret_d20": 0.0641,
+    "ret_d60": -0.1272,
+    "csi300_ret_d60": -0.1571,
+    "ret_d120": -0.4026,
+    "csi300_ret_d120": -0.4553
+  },
+  "E20080918-01": {
+    "announce_date": "2008-09-18",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2008-09-19",
+    "baseline_date": "2008-09-18",
+    "baseline_close": 1895.837,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20080924-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.782542+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2008-09-19",
+        "end_close": 2075.091,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2008-09-25",
+        "end_close": 2297.501,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2008-10-23",
+        "end_close": 1875.561,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2008-12-18",
+        "end_close": 2015.694,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2009-03-23",
+        "end_close": 2325.48,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0946,
+    "csi300_ret_d1": 0.0934,
+    "ret_d5": 0.2119,
+    "csi300_ret_d5": 0.1728,
+    "ret_d20": -0.0107,
+    "csi300_ret_d20": -0.0323,
+    "ret_d60": 0.0632,
+    "csi300_ret_d60": 0.0786,
+    "ret_d120": 0.2266,
+    "csi300_ret_d120": 0.2866
+  },
+  "E20080924-01": {
+    "announce_date": "2008-09-24",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2008-09-25",
+    "baseline_date": "2008-09-24",
+    "baseline_close": 2216.811,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20080918-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.782542+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2008-09-25",
+        "end_close": 2297.501,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2008-10-08",
+        "end_close": 2092.224,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2008-10-29",
+        "end_close": 1719.812,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2008-12-24",
+        "end_close": 1863.8,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2009-03-27",
+        "end_close": 2374.438,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0364,
+    "csi300_ret_d1": 0.0396,
+    "ret_d5": -0.0562,
+    "csi300_ret_d5": -0.0542,
+    "ret_d20": -0.2242,
+    "csi300_ret_d20": -0.2247,
+    "ret_d60": -0.1592,
+    "csi300_ret_d60": -0.1177,
+    "ret_d120": 0.0711,
+    "csi300_ret_d120": 0.1684
+  },
+  "E20090610-01": {
+    "announce_date": "2009-06-10",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2009-06-11",
+    "baseline_date": "2009-06-10",
+    "baseline_close": 2816.247,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.782542+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2009-06-11",
+        "end_close": 2797.32,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2009-06-17",
+        "end_close": 2810.123,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2009-07-08",
+        "end_close": 3080.774,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2009-09-02",
+        "end_close": 2714.974,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2009-12-03",
+        "end_close": 3264.628,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": -0.0067,
+    "csi300_ret_d1": -0.0094,
+    "ret_d5": -0.0022,
+    "csi300_ret_d5": 0.007,
+    "ret_d20": 0.0939,
+    "csi300_ret_d20": 0.1213,
+    "ret_d60": -0.036,
+    "csi300_ret_d60": -0.033,
+    "ret_d120": 0.1592,
+    "csi300_ret_d120": 0.2011
+  },
+  "E20111010-01": {
+    "announce_date": "2011-10-10",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2011-10-11",
+    "baseline_date": "2011-10-10",
+    "baseline_close": 2344.787,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.782542+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2011-10-11",
+        "end_close": 2348.516,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2011-10-17",
+        "end_close": 2440.402,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2011-11-07",
+        "end_close": 2509.799,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2012-01-04",
+        "end_close": 2169.39,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2012-04-09",
+        "end_close": 2285.777,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0016,
+    "csi300_ret_d1": -0.002,
+    "ret_d5": 0.0408,
+    "csi300_ret_d5": 0.043,
+    "ret_d20": 0.0704,
+    "csi300_ret_d20": 0.0701,
+    "ret_d60": -0.0748,
+    "csi300_ret_d60": -0.101,
+    "ret_d120": -0.0252,
+    "csi300_ret_d120": -0.0242
+  },
+  "E20121012-01": {
+    "announce_date": "2012-10-12",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2012-10-15",
+    "baseline_date": "2012-10-12",
+    "baseline_close": 2104.932,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.782542+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2012-10-15",
+        "end_close": 2098.703,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2012-10-19",
+        "end_close": 2128.302,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2012-11-09",
+        "end_close": 2069.067,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2013-01-09",
+        "end_close": 2275.34,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2013-04-12",
+        "end_close": 2206.78,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": -0.003,
+    "csi300_ret_d1": -0.0042,
+    "ret_d5": 0.0111,
+    "csi300_ret_d5": 0.0121,
+    "ret_d20": -0.017,
+    "csi300_ret_d20": -0.0276,
+    "ret_d60": 0.081,
+    "csi300_ret_d60": 0.0962,
+    "ret_d120": 0.0484,
+    "csi300_ret_d120": 0.0684
+  },
+  "E20131130-01": {
+    "announce_date": "2013-11-30",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2013-12-02",
+    "baseline_date": "2013-11-29",
+    "baseline_close": 2220.504,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.782542+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2013-12-02",
+        "end_close": 2207.371,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2013-12-06",
+        "end_close": 2237.108,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2013-12-27",
+        "end_close": 2101.251,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2014-03-03",
+        "end_close": 2075.235,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2014-05-29",
+        "end_close": 2040.595,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": -0.0059,
+    "csi300_ret_d1": -0.0083,
+    "ret_d5": 0.0075,
+    "csi300_ret_d5": 0.0055,
+    "ret_d20": -0.0537,
+    "csi300_ret_d20": -0.0555,
+    "ret_d60": -0.0654,
+    "csi300_ret_d60": -0.1019,
+    "ret_d120": -0.081,
+    "csi300_ret_d120": -0.1164
+  },
+  "E20150629-01": {
+    "announce_date": "2015-06-29",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2015-06-30",
+    "baseline_date": "2015-06-29",
+    "baseline_close": 4053.03,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-01",
+      "E20150704-02",
+      "E20150705-01",
+      "E20150705-02",
+      "E20150708-01",
+      "E20150708-02",
+      "E20150708-03",
+      "E20150708-04",
+      "E20150708-05",
+      "E20150708-06",
+      "E20150708-07",
+      "E20150708-08",
+      "E20150709-01",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.782542+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-06-30",
+        "end_close": 4277.222,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-06",
+        "end_close": 3775.912,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-07-27",
+        "end_close": 3725.558,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-09-23",
+        "end_close": 3115.888,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2015-12-23",
+        "end_close": 3636.089,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0553,
+    "csi300_ret_d1": 0.0671,
+    "ret_d5": -0.0684,
+    "csi300_ret_d5": -0.046,
+    "ret_d20": -0.0808,
+    "csi300_ret_d20": -0.0889,
+    "ret_d60": -0.2312,
+    "csi300_ret_d60": -0.2215,
+    "ret_d120": -0.1029,
+    "csi300_ret_d120": -0.0776
+  },
+  "E20150703-01": {
+    "announce_date": "2015-07-03",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2015-07-06",
+    "baseline_date": "2015-07-03",
+    "baseline_close": 3686.915,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20150704-01",
+      "E20150704-02",
+      "E20150705-01",
+      "E20150705-02",
+      "E20150708-01",
+      "E20150708-02",
+      "E20150708-03",
+      "E20150708-04",
+      "E20150708-05",
+      "E20150708-06",
+      "E20150708-07",
+      "E20150708-08",
+      "E20150709-01",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.782542+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-06",
+        "end_close": 3775.912,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-10",
+        "end_close": 3877.803,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-07-31",
+        "end_close": 3663.726,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-09-29",
+        "end_close": 3038.137,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2015-12-29",
+        "end_close": 3563.736,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0241,
+    "csi300_ret_d1": 0.029,
+    "ret_d5": 0.0518,
+    "csi300_ret_d5": 0.0568,
+    "ret_d20": -0.0063,
+    "csi300_ret_d20": -0.0178,
+    "ret_d60": -0.176,
+    "csi300_ret_d60": -0.182,
+    "ret_d120": -0.0334,
+    "csi300_ret_d120": -0.0319
+  },
+  "E20150704-01": {
+    "announce_date": "2015-07-04",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2015-07-06",
+    "baseline_date": "2015-07-03",
+    "baseline_close": 3686.915,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-02",
+      "E20150705-01",
+      "E20150705-02",
+      "E20150708-01",
+      "E20150708-02",
+      "E20150708-03",
+      "E20150708-04",
+      "E20150708-05",
+      "E20150708-06",
+      "E20150708-07",
+      "E20150708-08",
+      "E20150709-01",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.782542+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-06",
+        "end_close": 3775.912,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-10",
+        "end_close": 3877.803,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-07-31",
+        "end_close": 3663.726,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-09-29",
+        "end_close": 3038.137,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2015-12-29",
+        "end_close": 3563.736,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0241,
+    "csi300_ret_d1": 0.029,
+    "ret_d5": 0.0518,
+    "csi300_ret_d5": 0.0568,
+    "ret_d20": -0.0063,
+    "csi300_ret_d20": -0.0178,
+    "ret_d60": -0.176,
+    "csi300_ret_d60": -0.182,
+    "ret_d120": -0.0334,
+    "csi300_ret_d120": -0.0319
+  },
+  "E20150704-02": {
+    "announce_date": "2015-07-04",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2015-07-06",
+    "baseline_date": "2015-07-03",
+    "baseline_close": 3686.915,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-01",
+      "E20150705-01",
+      "E20150705-02",
+      "E20150708-01",
+      "E20150708-02",
+      "E20150708-03",
+      "E20150708-04",
+      "E20150708-05",
+      "E20150708-06",
+      "E20150708-07",
+      "E20150708-08",
+      "E20150709-01",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.783539+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-06",
+        "end_close": 3775.912,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-10",
+        "end_close": 3877.803,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-07-31",
+        "end_close": 3663.726,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-09-29",
+        "end_close": 3038.137,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2015-12-29",
+        "end_close": 3563.736,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0241,
+    "csi300_ret_d1": 0.029,
+    "ret_d5": 0.0518,
+    "csi300_ret_d5": 0.0568,
+    "ret_d20": -0.0063,
+    "csi300_ret_d20": -0.0178,
+    "ret_d60": -0.176,
+    "csi300_ret_d60": -0.182,
+    "ret_d120": -0.0334,
+    "csi300_ret_d120": -0.0319
+  },
+  "E20150705-01": {
+    "announce_date": "2015-07-05",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2015-07-06",
+    "baseline_date": "2015-07-03",
+    "baseline_close": 3686.915,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-01",
+      "E20150704-02",
+      "E20150705-02",
+      "E20150708-01",
+      "E20150708-02",
+      "E20150708-03",
+      "E20150708-04",
+      "E20150708-05",
+      "E20150708-06",
+      "E20150708-07",
+      "E20150708-08",
+      "E20150709-01",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.783539+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-06",
+        "end_close": 3775.912,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-10",
+        "end_close": 3877.803,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-07-31",
+        "end_close": 3663.726,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-09-29",
+        "end_close": 3038.137,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2015-12-29",
+        "end_close": 3563.736,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0241,
+    "csi300_ret_d1": 0.029,
+    "ret_d5": 0.0518,
+    "csi300_ret_d5": 0.0568,
+    "ret_d20": -0.0063,
+    "csi300_ret_d20": -0.0178,
+    "ret_d60": -0.176,
+    "csi300_ret_d60": -0.182,
+    "ret_d120": -0.0334,
+    "csi300_ret_d120": -0.0319
+  },
+  "E20150705-02": {
+    "announce_date": "2015-07-05",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2015-07-06",
+    "baseline_date": "2015-07-03",
+    "baseline_close": 3686.915,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-01",
+      "E20150704-02",
+      "E20150705-01",
+      "E20150708-01",
+      "E20150708-02",
+      "E20150708-03",
+      "E20150708-04",
+      "E20150708-05",
+      "E20150708-06",
+      "E20150708-07",
+      "E20150708-08",
+      "E20150709-01",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.783539+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-06",
+        "end_close": 3775.912,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-10",
+        "end_close": 3877.803,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-07-31",
+        "end_close": 3663.726,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-09-29",
+        "end_close": 3038.137,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2015-12-29",
+        "end_close": 3563.736,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0241,
+    "csi300_ret_d1": 0.029,
+    "ret_d5": 0.0518,
+    "csi300_ret_d5": 0.0568,
+    "ret_d20": -0.0063,
+    "csi300_ret_d20": -0.0178,
+    "ret_d60": -0.176,
+    "csi300_ret_d60": -0.182,
+    "ret_d120": -0.0334,
+    "csi300_ret_d120": -0.0319
+  },
+  "E20150708-01": {
+    "announce_date": "2015-07-08",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2015-07-09",
+    "baseline_date": "2015-07-08",
+    "baseline_close": 3507.192,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-01",
+      "E20150704-02",
+      "E20150705-01",
+      "E20150705-02",
+      "E20150708-02",
+      "E20150708-03",
+      "E20150708-04",
+      "E20150708-05",
+      "E20150708-06",
+      "E20150708-07",
+      "E20150708-08",
+      "E20150709-01",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.783539+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-09",
+        "end_close": 3709.33,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-15",
+        "end_close": 3805.703,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-08-05",
+        "end_close": 3694.573,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-10-09",
+        "end_close": 3183.152,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-01-04",
+        "end_close": 3296.258,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0576,
+    "csi300_ret_d1": 0.064,
+    "ret_d5": 0.0851,
+    "csi300_ret_d5": 0.0829,
+    "ret_d20": 0.0534,
+    "csi300_ret_d20": 0.0557,
+    "ret_d60": -0.0924,
+    "csi300_ret_d60": -0.0882,
+    "ret_d120": -0.0601,
+    "csi300_ret_d120": -0.053
+  },
+  "E20150708-02": {
+    "announce_date": "2015-07-08",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2015-07-09",
+    "baseline_date": "2015-07-08",
+    "baseline_close": 3507.192,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-01",
+      "E20150704-02",
+      "E20150705-01",
+      "E20150705-02",
+      "E20150708-01",
+      "E20150708-03",
+      "E20150708-04",
+      "E20150708-05",
+      "E20150708-06",
+      "E20150708-07",
+      "E20150708-08",
+      "E20150709-01",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.783539+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-09",
+        "end_close": 3709.33,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-15",
+        "end_close": 3805.703,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-08-05",
+        "end_close": 3694.573,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-10-09",
+        "end_close": 3183.152,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-01-04",
+        "end_close": 3296.258,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0576,
+    "csi300_ret_d1": 0.064,
+    "ret_d5": 0.0851,
+    "csi300_ret_d5": 0.0829,
+    "ret_d20": 0.0534,
+    "csi300_ret_d20": 0.0557,
+    "ret_d60": -0.0924,
+    "csi300_ret_d60": -0.0882,
+    "ret_d120": -0.0601,
+    "csi300_ret_d120": -0.053
+  },
+  "E20150708-03": {
+    "announce_date": "2015-07-08",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2015-07-09",
+    "baseline_date": "2015-07-08",
+    "baseline_close": 3507.192,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-01",
+      "E20150704-02",
+      "E20150705-01",
+      "E20150705-02",
+      "E20150708-01",
+      "E20150708-02",
+      "E20150708-04",
+      "E20150708-05",
+      "E20150708-06",
+      "E20150708-07",
+      "E20150708-08",
+      "E20150709-01",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.783539+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-09",
+        "end_close": 3709.33,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-15",
+        "end_close": 3805.703,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-08-05",
+        "end_close": 3694.573,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-10-09",
+        "end_close": 3183.152,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-01-04",
+        "end_close": 3296.258,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0576,
+    "csi300_ret_d1": 0.064,
+    "ret_d5": 0.0851,
+    "csi300_ret_d5": 0.0829,
+    "ret_d20": 0.0534,
+    "csi300_ret_d20": 0.0557,
+    "ret_d60": -0.0924,
+    "csi300_ret_d60": -0.0882,
+    "ret_d120": -0.0601,
+    "csi300_ret_d120": -0.053
+  },
+  "E20150708-04": {
+    "announce_date": "2015-07-08",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2015-07-09",
+    "baseline_date": "2015-07-08",
+    "baseline_close": 3507.192,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-01",
+      "E20150704-02",
+      "E20150705-01",
+      "E20150705-02",
+      "E20150708-01",
+      "E20150708-02",
+      "E20150708-03",
+      "E20150708-05",
+      "E20150708-06",
+      "E20150708-07",
+      "E20150708-08",
+      "E20150709-01",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.783539+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-09",
+        "end_close": 3709.33,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-15",
+        "end_close": 3805.703,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-08-05",
+        "end_close": 3694.573,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-10-09",
+        "end_close": 3183.152,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-01-04",
+        "end_close": 3296.258,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0576,
+    "csi300_ret_d1": 0.064,
+    "ret_d5": 0.0851,
+    "csi300_ret_d5": 0.0829,
+    "ret_d20": 0.0534,
+    "csi300_ret_d20": 0.0557,
+    "ret_d60": -0.0924,
+    "csi300_ret_d60": -0.0882,
+    "ret_d120": -0.0601,
+    "csi300_ret_d120": -0.053
+  },
+  "E20150708-05": {
+    "announce_date": "2015-07-08",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2015-07-09",
+    "baseline_date": "2015-07-08",
+    "baseline_close": 3507.192,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-01",
+      "E20150704-02",
+      "E20150705-01",
+      "E20150705-02",
+      "E20150708-01",
+      "E20150708-02",
+      "E20150708-03",
+      "E20150708-04",
+      "E20150708-06",
+      "E20150708-07",
+      "E20150708-08",
+      "E20150709-01",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.783539+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-09",
+        "end_close": 3709.33,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-15",
+        "end_close": 3805.703,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-08-05",
+        "end_close": 3694.573,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-10-09",
+        "end_close": 3183.152,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-01-04",
+        "end_close": 3296.258,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0576,
+    "csi300_ret_d1": 0.064,
+    "ret_d5": 0.0851,
+    "csi300_ret_d5": 0.0829,
+    "ret_d20": 0.0534,
+    "csi300_ret_d20": 0.0557,
+    "ret_d60": -0.0924,
+    "csi300_ret_d60": -0.0882,
+    "ret_d120": -0.0601,
+    "csi300_ret_d120": -0.053
+  },
+  "E20150708-06": {
+    "announce_date": "2015-07-08",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2015-07-09",
+    "baseline_date": "2015-07-08",
+    "baseline_close": 3507.192,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-01",
+      "E20150704-02",
+      "E20150705-01",
+      "E20150705-02",
+      "E20150708-01",
+      "E20150708-02",
+      "E20150708-03",
+      "E20150708-04",
+      "E20150708-05",
+      "E20150708-07",
+      "E20150708-08",
+      "E20150709-01",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.783539+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-09",
+        "end_close": 3709.33,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-15",
+        "end_close": 3805.703,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-08-05",
+        "end_close": 3694.573,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-10-09",
+        "end_close": 3183.152,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-01-04",
+        "end_close": 3296.258,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0576,
+    "csi300_ret_d1": 0.064,
+    "ret_d5": 0.0851,
+    "csi300_ret_d5": 0.0829,
+    "ret_d20": 0.0534,
+    "csi300_ret_d20": 0.0557,
+    "ret_d60": -0.0924,
+    "csi300_ret_d60": -0.0882,
+    "ret_d120": -0.0601,
+    "csi300_ret_d120": -0.053
+  },
+  "E20150708-07": {
+    "announce_date": "2015-07-08",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2015-07-09",
+    "baseline_date": "2015-07-08",
+    "baseline_close": 3507.192,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-01",
+      "E20150704-02",
+      "E20150705-01",
+      "E20150705-02",
+      "E20150708-01",
+      "E20150708-02",
+      "E20150708-03",
+      "E20150708-04",
+      "E20150708-05",
+      "E20150708-06",
+      "E20150708-08",
+      "E20150709-01",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.783539+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-09",
+        "end_close": 3709.33,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-15",
+        "end_close": 3805.703,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-08-05",
+        "end_close": 3694.573,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-10-09",
+        "end_close": 3183.152,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-01-04",
+        "end_close": 3296.258,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0576,
+    "csi300_ret_d1": 0.064,
+    "ret_d5": 0.0851,
+    "csi300_ret_d5": 0.0829,
+    "ret_d20": 0.0534,
+    "csi300_ret_d20": 0.0557,
+    "ret_d60": -0.0924,
+    "csi300_ret_d60": -0.0882,
+    "ret_d120": -0.0601,
+    "csi300_ret_d120": -0.053
+  },
+  "E20150708-08": {
+    "announce_date": "2015-07-08",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2015-07-09",
+    "baseline_date": "2015-07-08",
+    "baseline_close": 3507.192,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-01",
+      "E20150704-02",
+      "E20150705-01",
+      "E20150705-02",
+      "E20150708-01",
+      "E20150708-02",
+      "E20150708-03",
+      "E20150708-04",
+      "E20150708-05",
+      "E20150708-06",
+      "E20150708-07",
+      "E20150709-01",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.783539+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-09",
+        "end_close": 3709.33,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-15",
+        "end_close": 3805.703,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-08-05",
+        "end_close": 3694.573,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-10-09",
+        "end_close": 3183.152,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-01-04",
+        "end_close": 3296.258,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0576,
+    "csi300_ret_d1": 0.064,
+    "ret_d5": 0.0851,
+    "csi300_ret_d5": 0.0829,
+    "ret_d20": 0.0534,
+    "csi300_ret_d20": 0.0557,
+    "ret_d60": -0.0924,
+    "csi300_ret_d60": -0.0882,
+    "ret_d120": -0.0601,
+    "csi300_ret_d120": -0.053
+  },
+  "E20150709-01": {
+    "announce_date": "2015-07-09",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2015-07-10",
+    "baseline_date": "2015-07-09",
+    "baseline_close": 3709.33,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-01",
+      "E20150704-02",
+      "E20150705-01",
+      "E20150705-02",
+      "E20150708-01",
+      "E20150708-02",
+      "E20150708-03",
+      "E20150708-04",
+      "E20150708-05",
+      "E20150708-06",
+      "E20150708-07",
+      "E20150708-08",
+      "E20150709-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.783539+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-10",
+        "end_close": 3877.803,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-16",
+        "end_close": 3823.176,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-08-06",
+        "end_close": 3661.539,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-10-12",
+        "end_close": 3287.662,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-01-05",
+        "end_close": 3287.711,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0454,
+    "csi300_ret_d1": 0.0536,
+    "ret_d5": 0.0307,
+    "csi300_ret_d5": 0.0256,
+    "ret_d20": -0.0129,
+    "csi300_ret_d20": -0.0169,
+    "ret_d60": -0.1137,
+    "csi300_ret_d60": -0.1154,
+    "ret_d120": -0.1137,
+    "csi300_ret_d120": -0.1075
+  },
+  "E20150709-02": {
+    "announce_date": "2015-07-09",
+    "announce_timing": "intraday",
+    "reaction_day_0": "2015-07-09",
+    "baseline_date": "2015-07-08",
+    "baseline_close": 3507.192,
+    "intraday_flag": true,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20150703-01",
+      "E20150704-01",
+      "E20150704-02",
+      "E20150705-01",
+      "E20150705-02",
+      "E20150708-01",
+      "E20150708-02",
+      "E20150708-03",
+      "E20150708-04",
+      "E20150708-05",
+      "E20150708-06",
+      "E20150708-07",
+      "E20150708-08",
+      "E20150709-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.783539+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-07-09",
+        "end_close": 3709.33,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-07-15",
+        "end_close": 3805.703,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-08-05",
+        "end_close": 3694.573,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-10-09",
+        "end_close": 3183.152,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-01-04",
+        "end_close": 3296.258,
+        "reason": null
+      }
+    },
+    "notes": "盘中公布，首日表现包含公布前时段",
+    "ret_d1": 0.0576,
+    "csi300_ret_d1": 0.064,
+    "ret_d5": 0.0851,
+    "csi300_ret_d5": 0.0829,
+    "ret_d20": 0.0534,
+    "csi300_ret_d20": 0.0557,
+    "ret_d60": -0.0924,
+    "csi300_ret_d60": -0.0882,
+    "ret_d120": -0.0601,
+    "csi300_ret_d120": -0.053
+  },
+  "E20150814-01": {
+    "announce_date": "2015-08-14",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2015-08-17",
+    "baseline_date": "2015-08-14",
+    "baseline_close": 3965.335,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20150823-01",
+      "E20150902-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.784536+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-08-17",
+        "end_close": 3993.668,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-08-21",
+        "end_close": 3507.744,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-09-15",
+        "end_close": 3005.172,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-11-17",
+        "end_close": 3604.795,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-02-17",
+        "end_close": 2867.338,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0071,
+    "csi300_ret_d1": 0.0011,
+    "ret_d5": -0.1154,
+    "csi300_ret_d5": -0.1188,
+    "ret_d20": -0.2421,
+    "csi300_ret_d20": -0.2262,
+    "ret_d60": -0.0909,
+    "csi300_ret_d60": -0.0774,
+    "ret_d120": -0.2769,
+    "csi300_ret_d120": -0.248
+  },
+  "E20150823-01": {
+    "announce_date": "2015-08-23",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2015-08-24",
+    "baseline_date": "2015-08-21",
+    "baseline_close": 3507.744,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20150814-01",
+      "E20150902-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.784536+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-08-24",
+        "end_close": 3209.905,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-08-28",
+        "end_close": 3232.35,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-09-22",
+        "end_close": 3185.619,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-11-24",
+        "end_close": 3616.113,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-02-24",
+        "end_close": 2928.896,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": -0.0849,
+    "csi300_ret_d1": -0.0875,
+    "ret_d5": -0.0785,
+    "csi300_ret_d5": -0.0689,
+    "ret_d20": -0.0918,
+    "csi300_ret_d20": -0.0698,
+    "ret_d60": 0.0309,
+    "csi300_ret_d60": 0.0458,
+    "ret_d120": -0.165,
+    "csi300_ret_d120": -0.1337
+  },
+  "E20150902-01": {
+    "announce_date": "2015-09-02",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2015-09-07",
+    "baseline_date": "2015-09-02",
+    "baseline_close": 3160.167,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20150814-01",
+      "E20150823-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.784536+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-09-07",
+        "end_close": 3080.42,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-09-11",
+        "end_close": 3200.234,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-10-09",
+        "end_close": 3183.152,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2015-12-04",
+        "end_close": 3524.992,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-03-07",
+        "end_close": 2897.34,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": -0.0252,
+    "csi300_ret_d1": -0.0343,
+    "ret_d5": 0.0127,
+    "csi300_ret_d5": -0.0055,
+    "ret_d20": 0.0073,
+    "csi300_ret_d20": -0.0076,
+    "ret_d60": 0.1154,
+    "csi300_ret_d60": 0.0926,
+    "ret_d120": -0.0832,
+    "csi300_ret_d120": -0.0775
+  },
+  "E20151106-01": {
+    "announce_date": "2015-11-06",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2015-11-09",
+    "baseline_date": "2015-11-06",
+    "baseline_close": 3590.032,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.784536+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2015-11-09",
+        "end_close": 3646.881,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2015-11-13",
+        "end_close": 3580.839,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2015-12-04",
+        "end_close": 3524.992,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2016-02-01",
+        "end_close": 2688.854,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-05-04",
+        "end_close": 2991.272,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0158,
+    "csi300_ret_d1": 0.0124,
+    "ret_d5": -0.0026,
+    "csi300_ret_d5": -0.0124,
+    "ret_d20": -0.0181,
+    "csi300_ret_d20": -0.0305,
+    "ret_d60": -0.251,
+    "csi300_ret_d60": -0.2352,
+    "ret_d120": -0.1668,
+    "csi300_ret_d120": -0.1539
+  },
+  "E20160107-01": {
+    "announce_date": "2016-01-07",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2016-01-08",
+    "baseline_date": "2016-01-07",
+    "baseline_close": 3125.002,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20160107-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.784536+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2016-01-08",
+        "end_close": 3186.412,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2016-01-14",
+        "end_close": 3007.649,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2016-02-04",
+        "end_close": 2781.023,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2016-04-08",
+        "end_close": 2984.958,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-07-06",
+        "end_close": 3017.292,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0197,
+    "csi300_ret_d1": 0.0204,
+    "ret_d5": -0.0376,
+    "csi300_ret_d5": -0.0221,
+    "ret_d20": -0.1101,
+    "csi300_ret_d20": -0.094,
+    "ret_d60": -0.0448,
+    "csi300_ret_d60": -0.033,
+    "ret_d120": -0.0345,
+    "csi300_ret_d120": -0.0235
+  },
+  "E20160107-02": {
+    "announce_date": "2016-01-07",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2016-01-08",
+    "baseline_date": "2016-01-07",
+    "baseline_close": 3125.002,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20160107-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.784536+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2016-01-08",
+        "end_close": 3186.412,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2016-01-14",
+        "end_close": 3007.649,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2016-02-04",
+        "end_close": 2781.023,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2016-04-08",
+        "end_close": 2984.958,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2016-07-06",
+        "end_close": 3017.292,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0197,
+    "csi300_ret_d1": 0.0204,
+    "ret_d5": -0.0376,
+    "csi300_ret_d5": -0.0221,
+    "ret_d20": -0.1101,
+    "csi300_ret_d20": -0.094,
+    "ret_d60": -0.0448,
+    "csi300_ret_d60": -0.033,
+    "ret_d120": -0.0345,
+    "csi300_ret_d120": -0.0235
+  },
+  "E20170527-01": {
+    "announce_date": "2017-05-27",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2017-05-31",
+    "baseline_date": "2017-05-26",
+    "baseline_close": 3110.059,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.784536+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2017-05-31",
+        "end_close": 3117.178,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2017-06-06",
+        "end_close": 3102.126,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2017-06-27",
+        "end_close": 3191.197,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2017-08-22",
+        "end_close": 3290.226,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2017-11-21",
+        "end_close": 3410.498,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0023,
+    "csi300_ret_d1": 0.0036,
+    "ret_d5": -0.0026,
+    "csi300_ret_d5": 0.0036,
+    "ret_d20": 0.0261,
+    "csi300_ret_d20": 0.0558,
+    "ret_d60": 0.0579,
+    "csi300_ret_d60": 0.0781,
+    "ret_d120": 0.0966,
+    "csi300_ret_d120": 0.2118
+  },
+  "E20181019-01": {
+    "announce_date": "2018-10-19",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2018-10-22",
+    "baseline_date": "2018-10-19",
+    "baseline_close": 2550.465,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20181019-02",
+      "E20181022-01",
+      "E20181026-01",
+      "E20181026-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.784536+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2018-10-22",
+        "end_close": 2654.876,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2018-10-26",
+        "end_close": 2598.847,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2018-11-16",
+        "end_close": 2679.11,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2019-01-15",
+        "end_close": 2570.345,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2019-04-17",
+        "end_close": 3263.118,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0409,
+    "csi300_ret_d1": 0.0432,
+    "ret_d5": 0.019,
+    "csi300_ret_d5": 0.0123,
+    "ret_d20": 0.0504,
+    "csi300_ret_d20": 0.0391,
+    "ret_d60": 0.0078,
+    "csi300_ret_d60": -0.0022,
+    "ret_d120": 0.2794,
+    "csi300_ret_d120": 0.3038
+  },
+  "E20181019-02": {
+    "announce_date": "2018-10-19",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2018-10-22",
+    "baseline_date": "2018-10-19",
+    "baseline_close": 2550.465,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20181022-01",
+      "E20181026-01",
+      "E20181026-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.784536+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2018-10-22",
+        "end_close": 2654.876,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2018-10-26",
+        "end_close": 2598.847,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2018-11-16",
+        "end_close": 2679.11,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2019-01-15",
+        "end_close": 2570.345,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2019-04-17",
+        "end_close": 3263.118,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0409,
+    "csi300_ret_d1": 0.0432,
+    "ret_d5": 0.019,
+    "csi300_ret_d5": 0.0123,
+    "ret_d20": 0.0504,
+    "csi300_ret_d20": 0.0391,
+    "ret_d60": 0.0078,
+    "csi300_ret_d60": -0.0022,
+    "ret_d120": 0.2794,
+    "csi300_ret_d120": 0.3038
+  },
+  "E20181019-03": {
+    "announce_date": "2018-10-19",
+    "announce_timing": "pre_market",
+    "reaction_day_0": "2018-10-19",
+    "baseline_date": "2018-10-18",
+    "baseline_close": 2486.419,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20181019-02",
+      "E20181022-01",
+      "E20181026-01",
+      "E20181026-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.784536+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2018-10-19",
+        "end_close": 2550.465,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2018-10-25",
+        "end_close": 2603.8,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2018-11-15",
+        "end_close": 2668.17,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2019-01-14",
+        "end_close": 2535.765,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2019-04-16",
+        "end_close": 3253.598,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0258,
+    "csi300_ret_d1": 0.0297,
+    "ret_d5": 0.0472,
+    "csi300_ret_d5": 0.0492,
+    "ret_d20": 0.0731,
+    "csi300_ret_d20": 0.065,
+    "ret_d60": 0.0198,
+    "csi300_ret_d60": 0.0077,
+    "ret_d120": 0.3085,
+    "csi300_ret_d120": 0.3421
+  },
+  "E20181019-04": {
+    "announce_date": "2018-10-19",
+    "announce_timing": "intraday",
+    "reaction_day_0": "2018-10-19",
+    "baseline_date": "2018-10-18",
+    "baseline_close": 2486.419,
+    "intraday_flag": true,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20181019-02",
+      "E20181022-01",
+      "E20181026-01",
+      "E20181026-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.784536+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2018-10-19",
+        "end_close": 2550.465,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2018-10-25",
+        "end_close": 2603.8,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2018-11-15",
+        "end_close": 2668.17,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2019-01-14",
+        "end_close": 2535.765,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2019-04-16",
+        "end_close": 3253.598,
+        "reason": null
+      }
+    },
+    "notes": "盘中公布，首日表现包含公布前时段",
+    "ret_d1": 0.0258,
+    "csi300_ret_d1": 0.0297,
+    "ret_d5": 0.0472,
+    "csi300_ret_d5": 0.0492,
+    "ret_d20": 0.0731,
+    "csi300_ret_d20": 0.065,
+    "ret_d60": 0.0198,
+    "csi300_ret_d60": 0.0077,
+    "ret_d120": 0.3085,
+    "csi300_ret_d120": 0.3421
+  },
+  "E20181022-01": {
+    "announce_date": "2018-10-22",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2018-10-23",
+    "baseline_date": "2018-10-22",
+    "baseline_close": 2654.876,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20181019-02",
+      "E20181026-01",
+      "E20181026-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.784536+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2018-10-23",
+        "end_close": 2594.826,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2018-10-29",
+        "end_close": 2542.103,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2018-11-19",
+        "end_close": 2703.512,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2019-01-16",
+        "end_close": 2570.422,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2019-04-18",
+        "end_close": 3250.201,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": -0.0226,
+    "csi300_ret_d1": -0.0266,
+    "ret_d5": -0.0425,
+    "csi300_ret_d5": -0.0591,
+    "ret_d20": 0.0183,
+    "csi300_ret_d20": 0.0074,
+    "ret_d60": -0.0318,
+    "csi300_ret_d60": -0.0433,
+    "ret_d120": 0.2242,
+    "csi300_ret_d120": 0.2452
+  },
+  "E20181026-01": {
+    "announce_date": "2018-10-26",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2018-10-29",
+    "baseline_date": "2018-10-26",
+    "baseline_close": 2598.847,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20181019-02",
+      "E20181022-01",
+      "E20181026-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.784536+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2018-10-29",
+        "end_close": 2542.103,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2018-11-02",
+        "end_close": 2676.476,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2018-11-23",
+        "end_close": 2579.483,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2019-01-22",
+        "end_close": 2579.704,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2019-04-24",
+        "end_close": 3201.614,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": -0.0218,
+    "csi300_ret_d1": -0.0305,
+    "ret_d5": 0.0299,
+    "csi300_ret_d5": 0.0367,
+    "ret_d20": -0.0075,
+    "csi300_ret_d20": -0.0095,
+    "ret_d60": -0.0074,
+    "csi300_ret_d60": -0.0096,
+    "ret_d120": 0.2319,
+    "csi300_ret_d120": 0.2699
+  },
+  "E20181026-02": {
+    "announce_date": "2018-10-26",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2018-10-29",
+    "baseline_date": "2018-10-26",
+    "baseline_close": 2598.847,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20181019-02",
+      "E20181022-01",
+      "E20181026-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.785533+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2018-10-29",
+        "end_close": 2542.103,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2018-11-02",
+        "end_close": 2676.476,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2018-11-23",
+        "end_close": 2579.483,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2019-01-22",
+        "end_close": 2579.704,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2019-04-24",
+        "end_close": 3201.614,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": -0.0218,
+    "csi300_ret_d1": -0.0305,
+    "ret_d5": 0.0299,
+    "csi300_ret_d5": 0.0367,
+    "ret_d20": -0.0075,
+    "csi300_ret_d20": -0.0095,
+    "ret_d60": -0.0074,
+    "csi300_ret_d60": -0.0096,
+    "ret_d120": 0.2319,
+    "csi300_ret_d120": 0.2699
+  },
+  "E20181101-01": {
+    "announce_date": "2018-11-01",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2018-11-02",
+    "baseline_date": "2018-11-01",
+    "baseline_close": 2606.237,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20181019-02",
+      "E20181022-01",
+      "E20181026-01",
+      "E20181026-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.785533+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2018-11-02",
+        "end_close": 2676.476,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2018-11-08",
+        "end_close": 2635.632,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2018-11-29",
+        "end_close": 2567.443,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2019-01-28",
+        "end_close": 2596.977,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2019-04-30",
+        "end_close": 3078.339,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.027,
+    "csi300_ret_d1": 0.0356,
+    "ret_d5": 0.0113,
+    "csi300_ret_d5": 0.0112,
+    "ret_d20": -0.0149,
+    "csi300_ret_d20": -0.0124,
+    "ret_d60": -0.0036,
+    "csi300_ret_d60": 0.0021,
+    "ret_d120": 0.1811,
+    "csi300_ret_d120": 0.2317
+  },
+  "E20190118-01": {
+    "announce_date": "2019-01-18",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2019-01-21",
+    "baseline_date": "2019-01-18",
+    "baseline_close": 2596.006,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.785533+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2019-01-21",
+        "end_close": 2610.509,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2019-01-25",
+        "end_close": 2601.723,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2019-02-22",
+        "end_close": 2804.226,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2019-04-22",
+        "end_close": 3215.043,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2019-07-19",
+        "end_close": 2924.201,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0056,
+    "csi300_ret_d1": 0.0055,
+    "ret_d5": 0.0022,
+    "csi300_ret_d5": 0.0051,
+    "ret_d20": 0.0802,
+    "csi300_ret_d20": 0.1111,
+    "ret_d60": 0.2385,
+    "csi300_ret_d60": 0.2706,
+    "ret_d120": 0.1264,
+    "csi300_ret_d120": 0.2019
+  },
+  "E20200201-01": {
+    "announce_date": "2020-02-01",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2020-02-03",
+    "baseline_date": "2020-01-23",
+    "baseline_close": 2976.528,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20200215-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.785533+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2020-02-03",
+        "end_close": 2746.606,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2020-02-07",
+        "end_close": 2875.964,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2020-02-28",
+        "end_close": 2880.304,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2020-04-27",
+        "end_close": 2815.495,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2020-07-27",
+        "end_close": 3205.227,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": -0.0772,
+    "csi300_ret_d1": -0.0788,
+    "ret_d5": -0.0338,
+    "csi300_ret_d5": -0.026,
+    "ret_d20": -0.0323,
+    "csi300_ret_d20": -0.0159,
+    "ret_d60": -0.0541,
+    "csi300_ret_d60": -0.0452,
+    "ret_d120": 0.0768,
+    "csi300_ret_d120": 0.131
+  },
+  "E20200215-01": {
+    "announce_date": "2020-02-15",
+    "announce_timing": "pre_market",
+    "reaction_day_0": "2020-02-17",
+    "baseline_date": "2020-02-14",
+    "baseline_close": 2917.008,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20200201-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.785533+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2020-02-17",
+        "end_close": 2983.622,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2020-02-21",
+        "end_close": 3039.669,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2020-03-13",
+        "end_close": 2887.427,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2020-05-14",
+        "end_close": 2870.342,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2020-08-10",
+        "end_close": 3379.252,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0228,
+    "csi300_ret_d1": 0.0225,
+    "ret_d5": 0.0421,
+    "csi300_ret_d5": 0.0406,
+    "ret_d20": -0.0101,
+    "csi300_ret_d20": -0.0232,
+    "ret_d60": -0.016,
+    "csi300_ret_d60": -0.0157,
+    "ret_d120": 0.1585,
+    "csi300_ret_d120": 0.1849
+  },
+  "E20220316-01": {
+    "announce_date": "2022-03-16",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2022-03-17",
+    "baseline_date": "2022-03-16",
+    "baseline_close": 3170.71,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.785533+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2022-03-17",
+        "end_close": 3215.045,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2022-03-23",
+        "end_close": 3271.033,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2022-04-15",
+        "end_close": 3211.245,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2022-06-16",
+        "end_close": 3285.385,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2022-09-08",
+        "end_close": 3235.586,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.014,
+    "csi300_ret_d1": 0.0196,
+    "ret_d5": 0.0316,
+    "csi300_ret_d5": 0.029,
+    "ret_d20": 0.0128,
+    "csi300_ret_d20": 0.0079,
+    "ret_d60": 0.0362,
+    "csi300_ret_d60": 0.0226,
+    "ret_d120": 0.0205,
+    "csi300_ret_d120": -0.0285
+  },
+  "E20220421-01": {
+    "announce_date": "2022-04-21",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2022-04-22",
+    "baseline_date": "2022-04-21",
+    "baseline_close": 3079.808,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.785533+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2022-04-22",
+        "end_close": 3086.919,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2022-04-28",
+        "end_close": 2975.485,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2022-05-24",
+        "end_close": 3070.927,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2022-07-20",
+        "end_close": 3304.724,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2022-10-20",
+        "end_close": 3035.05,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0023,
+    "csi300_ret_d1": 0.0044,
+    "ret_d5": -0.0339,
+    "csi300_ret_d5": -0.0187,
+    "ret_d20": -0.0029,
+    "csi300_ret_d20": -0.0092,
+    "ret_d60": 0.073,
+    "csi300_ret_d60": 0.0721,
+    "ret_d120": -0.0145,
+    "csi300_ret_d120": -0.0603
+  },
+  "E20221020-01": {
+    "announce_date": "2022-10-20",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2022-10-21",
+    "baseline_date": "2022-10-20",
+    "baseline_close": 3035.05,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.785533+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2022-10-21",
+        "end_close": 3038.929,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2022-10-27",
+        "end_close": 2982.903,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2022-11-17",
+        "end_close": 3115.435,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2023-01-13",
+        "end_close": 3195.306,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2023-04-17",
+        "end_close": 3385.61,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0013,
+    "csi300_ret_d1": -0.0032,
+    "ret_d5": -0.0172,
+    "csi300_ret_d5": -0.033,
+    "ret_d20": 0.0265,
+    "csi300_ret_d20": 0.017,
+    "ret_d60": 0.0528,
+    "csi300_ret_d60": 0.0851,
+    "ret_d120": 0.1155,
+    "csi300_ret_d120": 0.1051
+  },
+  "E20221128-01": {
+    "announce_date": "2022-11-28",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2022-11-29",
+    "baseline_date": "2022-11-28",
+    "baseline_close": 3078.549,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.785533+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2022-11-29",
+        "end_close": 3149.748,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2022-12-05",
+        "end_close": 3211.814,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2022-12-26",
+        "end_close": 3065.563,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2023-02-28",
+        "end_close": 3279.605,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2023-05-29",
+        "end_close": 3221.448,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0231,
+    "csi300_ret_d1": 0.0309,
+    "ret_d5": 0.0433,
+    "csi300_ret_d5": 0.0572,
+    "ret_d20": -0.0042,
+    "csi300_ret_d20": 0.0295,
+    "ret_d60": 0.0653,
+    "csi300_ret_d60": 0.0901,
+    "ret_d120": 0.0464,
+    "csi300_ret_d120": 0.027
+  },
+  "E20230724-01": {
+    "announce_date": "2023-07-24",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2023-07-25",
+    "baseline_date": "2023-07-24",
+    "baseline_close": 3164.161,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20230818-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.785533+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2023-07-25",
+        "end_close": 3231.521,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2023-07-31",
+        "end_close": 3291.04,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2023-08-21",
+        "end_close": 3092.978,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2023-10-24",
+        "end_close": 2962.244,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2024-01-17",
+        "end_close": 2833.615,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0213,
+    "csi300_ret_d1": 0.0289,
+    "ret_d5": 0.0401,
+    "csi300_ret_d5": 0.055,
+    "ret_d20": -0.0225,
+    "csi300_ret_d20": -0.0199,
+    "ret_d60": -0.0638,
+    "csi300_ret_d60": -0.0836,
+    "ret_d120": -0.1045,
+    "csi300_ret_d120": -0.1514
+  },
+  "E20230818-01": {
+    "announce_date": "2023-08-18",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2023-08-21",
+    "baseline_date": "2023-08-18",
+    "baseline_close": 3131.953,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20230827-01",
+      "E20230827-02",
+      "E20230827-03"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.785533+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2023-08-21",
+        "end_close": 3092.978,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2023-08-25",
+        "end_close": 3064.075,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2023-09-15",
+        "end_close": 3117.743,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2023-11-20",
+        "end_close": 3068.319,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2024-02-21",
+        "end_close": 2950.956,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": -0.0124,
+    "csi300_ret_d1": -0.0144,
+    "ret_d5": -0.0217,
+    "csi300_ret_d5": -0.0198,
+    "ret_d20": -0.0045,
+    "csi300_ret_d20": -0.0199,
+    "ret_d60": -0.0203,
+    "csi300_ret_d60": -0.0549,
+    "ret_d120": -0.0578,
+    "csi300_ret_d120": -0.0865
+  },
+  "E20230827-01": {
+    "announce_date": "2023-08-27",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2023-08-28",
+    "baseline_date": "2023-08-25",
+    "baseline_close": 3064.075,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20230818-01",
+      "E20230827-02",
+      "E20230827-03"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.785533+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2023-08-28",
+        "end_close": 3098.636,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2023-09-01",
+        "end_close": 3133.247,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2023-09-22",
+        "end_close": 3132.432,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2023-11-27",
+        "end_close": 3031.7,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2024-02-28",
+        "end_close": 2957.852,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0113,
+    "csi300_ret_d1": 0.0117,
+    "ret_d5": 0.0226,
+    "csi300_ret_d5": 0.0222,
+    "ret_d20": 0.0223,
+    "csi300_ret_d20": 0.008,
+    "ret_d60": -0.0106,
+    "csi300_ret_d60": -0.0532,
+    "ret_d120": -0.0347,
+    "csi300_ret_d120": -0.0698
+  },
+  "E20230827-02": {
+    "announce_date": "2023-08-27",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2023-08-28",
+    "baseline_date": "2023-08-25",
+    "baseline_close": 3064.075,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20230818-01",
+      "E20230827-01",
+      "E20230827-03"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.785533+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2023-08-28",
+        "end_close": 3098.636,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2023-09-01",
+        "end_close": 3133.247,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2023-09-22",
+        "end_close": 3132.432,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2023-11-27",
+        "end_close": 3031.7,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2024-02-28",
+        "end_close": 2957.852,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0113,
+    "csi300_ret_d1": 0.0117,
+    "ret_d5": 0.0226,
+    "csi300_ret_d5": 0.0222,
+    "ret_d20": 0.0223,
+    "csi300_ret_d20": 0.008,
+    "ret_d60": -0.0106,
+    "csi300_ret_d60": -0.0532,
+    "ret_d120": -0.0347,
+    "csi300_ret_d120": -0.0698
+  },
+  "E20230827-03": {
+    "announce_date": "2023-08-27",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2023-08-28",
+    "baseline_date": "2023-08-25",
+    "baseline_close": 3064.075,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20230818-01",
+      "E20230827-01",
+      "E20230827-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.785533+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2023-08-28",
+        "end_close": 3098.636,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2023-09-01",
+        "end_close": 3133.247,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2023-09-22",
+        "end_close": 3132.432,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2023-11-27",
+        "end_close": 3031.7,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2024-02-28",
+        "end_close": 2957.852,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0113,
+    "csi300_ret_d1": 0.0117,
+    "ret_d5": 0.0226,
+    "csi300_ret_d5": 0.0222,
+    "ret_d20": 0.0223,
+    "csi300_ret_d20": 0.008,
+    "ret_d60": -0.0106,
+    "csi300_ret_d60": -0.0532,
+    "ret_d120": -0.0347,
+    "csi300_ret_d120": -0.0698
+  },
+  "E20231011-01": {
+    "announce_date": "2023-10-11",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2023-10-12",
+    "baseline_date": "2023-10-11",
+    "baseline_close": 3078.956,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20231023-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.786531+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2023-10-12",
+        "end_close": 3107.901,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2023-10-18",
+        "end_close": 3058.71,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2023-11-08",
+        "end_close": 3052.373,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2024-01-04",
+        "end_close": 2954.349,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2024-04-09",
+        "end_close": 3048.537,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0094,
+    "csi300_ret_d1": 0.0095,
+    "ret_d5": -0.0066,
+    "csi300_ret_d5": -0.0155,
+    "ret_d20": -0.0086,
+    "csi300_ret_d20": -0.0154,
+    "ret_d60": -0.0405,
+    "csi300_ret_d60": -0.0874,
+    "ret_d120": -0.0099,
+    "csi300_ret_d120": -0.0366
+  },
+  "E20231023-01": {
+    "announce_date": "2023-10-23",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2023-10-24",
+    "baseline_date": "2023-10-23",
+    "baseline_close": 2939.291,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20231011-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.786531+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2023-10-24",
+        "end_close": 2962.244,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2023-10-30",
+        "end_close": 3021.553,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2023-11-20",
+        "end_close": 3068.319,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2024-01-16",
+        "end_close": 2893.989,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2024-04-19",
+        "end_close": 3065.261,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0078,
+    "csi300_ret_d1": 0.0037,
+    "ret_d5": 0.028,
+    "csi300_ret_d5": 0.0315,
+    "ret_d20": 0.0439,
+    "csi300_ret_d20": 0.0294,
+    "ret_d60": -0.0154,
+    "csi300_ret_d60": -0.0499,
+    "ret_d120": 0.0429,
+    "csi300_ret_d120": 0.0194
+  },
+  "E20240122-01": {
+    "announce_date": "2024-01-22",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2024-01-23",
+    "baseline_date": "2024-01-22",
+    "baseline_close": 2756.34,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20240206-01",
+      "E20240206-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.786531+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2024-01-23",
+        "end_close": 2770.976,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2024-01-29",
+        "end_close": 2883.356,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2024-02-27",
+        "end_close": 3015.481,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2024-04-25",
+        "end_close": 3052.9,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2024-07-24",
+        "end_close": 2901.952,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0053,
+    "csi300_ret_d1": 0.004,
+    "ret_d5": 0.0461,
+    "csi300_ret_d5": 0.0264,
+    "ret_d20": 0.094,
+    "csi300_ret_d20": 0.0857,
+    "ret_d60": 0.1076,
+    "csi300_ret_d60": 0.0967,
+    "ret_d120": 0.0528,
+    "csi300_ret_d120": 0.0619
+  },
+  "E20240206-01": {
+    "announce_date": "2024-02-06",
+    "announce_timing": "intraday",
+    "reaction_day_0": "2024-02-06",
+    "baseline_date": "2024-02-05",
+    "baseline_close": 2702.185,
+    "intraday_flag": true,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20240206-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.786531+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2024-02-06",
+        "end_close": 2789.486,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2024-02-20",
+        "end_close": 2922.73,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2024-03-12",
+        "end_close": 3055.935,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2024-05-14",
+        "end_close": 3145.774,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2024-08-07",
+        "end_close": 2869.834,
+        "reason": null
+      }
+    },
+    "notes": "盘中公布，首日表现包含公布前时段",
+    "ret_d1": 0.0323,
+    "csi300_ret_d1": 0.0348,
+    "ret_d5": 0.0816,
+    "csi300_ret_d5": 0.0658,
+    "ret_d20": 0.1309,
+    "csi300_ret_d20": 0.1241,
+    "ret_d60": 0.1642,
+    "csi300_ret_d60": 0.1427,
+    "ret_d120": 0.062,
+    "csi300_ret_d120": 0.0441
+  },
+  "E20240206-02": {
+    "announce_date": "2024-02-06",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2024-02-07",
+    "baseline_date": "2024-02-06",
+    "baseline_close": 2789.486,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20240206-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.786531+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2024-02-07",
+        "end_close": 2829.696,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2024-02-21",
+        "end_close": 2950.956,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2024-03-13",
+        "end_close": 3043.835,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2024-05-15",
+        "end_close": 3119.902,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2024-08-08",
+        "end_close": 2869.901,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0144,
+    "csi300_ret_d1": 0.0096,
+    "ret_d5": 0.0579,
+    "csi300_ret_d5": 0.0438,
+    "ret_d20": 0.0912,
+    "csi300_ret_d20": 0.0787,
+    "ret_d60": 0.1185,
+    "csi300_ret_d60": 0.0949,
+    "ret_d120": 0.0288,
+    "csi300_ret_d120": 0.0094
+  },
+  "E20240412-01": {
+    "announce_date": "2024-04-12",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2024-04-15",
+    "baseline_date": "2024-04-12",
+    "baseline_close": 3019.474,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.786531+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2024-04-15",
+        "end_close": 3057.378,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2024-04-19",
+        "end_close": 3065.261,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2024-05-15",
+        "end_close": 3119.902,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2024-07-11",
+        "end_close": 2970.387,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2024-10-14",
+        "end_close": 3284.323,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0126,
+    "csi300_ret_d1": 0.0211,
+    "ret_d5": 0.0152,
+    "csi300_ret_d5": 0.0189,
+    "ret_d20": 0.0333,
+    "csi300_ret_d20": 0.0432,
+    "ret_d60": -0.0163,
+    "csi300_ret_d60": -0.0022,
+    "ret_d120": 0.0877,
+    "csi300_ret_d120": 0.1397
+  },
+  "E20240710-01": {
+    "announce_date": "2024-07-10",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2024-07-11",
+    "baseline_date": "2024-07-10",
+    "baseline_close": 2939.364,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.786531+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2024-07-11",
+        "end_close": 2970.387,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2024-07-17",
+        "end_close": 2962.855,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2024-08-07",
+        "end_close": 2869.834,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2024-10-11",
+        "end_close": 3217.738,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2025-01-06",
+        "end_close": 3206.923,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0106,
+    "csi300_ret_d1": 0.0114,
+    "ret_d5": 0.008,
+    "csi300_ret_d5": 0.0212,
+    "ret_d20": -0.0237,
+    "csi300_ret_d20": -0.0255,
+    "ret_d60": 0.0947,
+    "csi300_ret_d60": 0.1336,
+    "ret_d120": 0.091,
+    "csi300_ret_d120": 0.0992
+  },
+  "E20240924-01": {
+    "announce_date": "2024-09-24",
+    "announce_timing": "intraday",
+    "reaction_day_0": "2024-09-24",
+    "baseline_date": "2024-09-23",
+    "baseline_close": 2748.918,
+    "intraday_flag": true,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20240926-01",
+      "E20241010-01",
+      "E20241018-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.786531+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2024-09-24",
+        "end_close": 2863.126,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2024-09-30",
+        "end_close": 3336.497,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2024-10-28",
+        "end_close": 3322.198,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2024-12-23",
+        "end_close": 3351.257,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2025-03-26",
+        "end_close": 3368.697,
+        "reason": null
+      }
+    },
+    "notes": "盘中公布，首日表现包含公布前时段",
+    "ret_d1": 0.0415,
+    "csi300_ret_d1": 0.0433,
+    "ret_d5": 0.2137,
+    "csi300_ret_d5": 0.2506,
+    "ret_d20": 0.2085,
+    "csi300_ret_d20": 0.2339,
+    "ret_d60": 0.2191,
+    "csi300_ret_d60": 0.2244,
+    "ret_d120": 0.2255,
+    "csi300_ret_d120": 0.2199
+  },
+  "E20240926-01": {
+    "announce_date": "2024-09-26",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2024-09-27",
+    "baseline_date": "2024-09-26",
+    "baseline_close": 3000.953,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20240924-01",
+      "E20241010-01",
+      "E20241018-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.786531+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2024-09-27",
+        "end_close": 3087.529,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2024-10-10",
+        "end_close": 3301.926,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2024-10-31",
+        "end_close": 3279.824,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2024-12-26",
+        "end_close": 3398.077,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2025-03-31",
+        "end_close": 3335.746,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0288,
+    "csi300_ret_d1": 0.0447,
+    "ret_d5": 0.1003,
+    "csi300_ret_d5": 0.1276,
+    "ret_d20": 0.0929,
+    "csi300_ret_d20": 0.0975,
+    "ret_d60": 0.1323,
+    "csi300_ret_d60": 0.1247,
+    "ret_d120": 0.1116,
+    "csi300_ret_d120": 0.0965
+  },
+  "E20240926-02": {
+    "announce_date": "2024-09-26",
+    "announce_timing": "intraday",
+    "reaction_day_0": "2024-09-26",
+    "baseline_date": "2024-09-25",
+    "baseline_close": 2896.306,
+    "intraday_flag": true,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20240924-01",
+      "E20240926-01",
+      "E20241010-01",
+      "E20241018-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.786531+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2024-09-26",
+        "end_close": 3000.953,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2024-10-09",
+        "end_close": 3258.858,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2024-10-30",
+        "end_close": 3266.238,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2024-12-25",
+        "end_close": 3393.35,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2025-03-28",
+        "end_close": 3351.307,
+        "reason": null
+      }
+    },
+    "notes": "盘中公布，首日表现包含公布前时段",
+    "ret_d1": 0.0361,
+    "csi300_ret_d1": 0.0423,
+    "ret_d5": 0.1252,
+    "csi300_ret_d5": 0.163,
+    "ret_d20": 0.1277,
+    "csi300_ret_d20": 0.1434,
+    "ret_d60": 0.1716,
+    "csi300_ret_d60": 0.1717,
+    "ret_d120": 0.1571,
+    "csi300_ret_d120": 0.151
+  },
+  "E20241010-01": {
+    "announce_date": "2024-10-10",
+    "announce_timing": "pre_market",
+    "reaction_day_0": "2024-10-10",
+    "baseline_date": "2024-10-09",
+    "baseline_close": 3258.858,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20240924-01",
+      "E20240926-01",
+      "E20241018-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.786531+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2024-10-10",
+        "end_close": 3301.926,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2024-10-16",
+        "end_close": 3202.948,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2024-11-06",
+        "end_close": 3383.806,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2025-01-02",
+        "end_close": 3262.561,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2025-04-07",
+        "end_close": 3096.576,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0132,
+    "csi300_ret_d1": 0.0106,
+    "ret_d5": -0.0172,
+    "csi300_ret_d5": -0.0314,
+    "ret_d20": 0.0383,
+    "csi300_ret_d20": 0.0173,
+    "ret_d60": 0.0011,
+    "csi300_ret_d60": -0.0343,
+    "ret_d120": -0.0498,
+    "csi300_ret_d120": -0.0927
+  },
+  "E20241018-01": {
+    "announce_date": "2024-10-18",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2024-10-21",
+    "baseline_date": "2024-10-18",
+    "baseline_close": 3261.563,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20240924-01",
+      "E20240926-01",
+      "E20241010-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.786531+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2024-10-21",
+        "end_close": 3268.11,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2024-10-25",
+        "end_close": 3299.7,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2024-11-15",
+        "end_close": 3330.726,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2025-01-13",
+        "end_close": 3160.755,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2025-04-16",
+        "end_close": 3276.004,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.002,
+    "csi300_ret_d1": 0.0025,
+    "ret_d5": 0.0117,
+    "csi300_ret_d5": 0.0079,
+    "ret_d20": 0.0212,
+    "csi300_ret_d20": 0.0111,
+    "ret_d60": -0.0309,
+    "csi300_ret_d60": -0.0516,
+    "ret_d120": 0.0044,
+    "csi300_ret_d120": -0.0388
+  },
+  "E20241209-01": {
+    "announce_date": "2024-12-09",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2024-12-10",
+    "baseline_date": "2024-12-09",
+    "baseline_close": 3402.534,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.787528+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2024-12-10",
+        "end_close": 3422.661,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2024-12-16",
+        "end_close": 3386.331,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2025-01-07",
+        "end_close": 3229.644,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2025-03-12",
+        "end_close": 3371.924,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2025-06-11",
+        "end_close": 3402.316,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0059,
+    "csi300_ret_d1": 0.0073,
+    "ret_d5": -0.0048,
+    "csi300_ret_d5": -0.0138,
+    "ret_d20": -0.0508,
+    "csi300_ret_d20": -0.043,
+    "ret_d60": -0.009,
+    "csi300_ret_d60": -0.0099,
+    "ret_d120": -0.0001,
+    "csi300_ret_d120": -0.0181
+  },
+  "E20241212-01": {
+    "announce_date": "2024-12-12",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2024-12-13",
+    "baseline_date": "2024-12-12",
+    "baseline_close": 3461.5,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.787528+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2024-12-13",
+        "end_close": 3391.878,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2024-12-19",
+        "end_close": 3370.033,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2025-01-10",
+        "end_close": 3168.524,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2025-03-17",
+        "end_close": 3426.129,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2025-06-16",
+        "end_close": 3388.729,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": -0.0201,
+    "csi300_ret_d1": -0.0237,
+    "ret_d5": -0.0264,
+    "csi300_ret_d5": -0.0206,
+    "ret_d20": -0.0846,
+    "csi300_ret_d20": -0.0735,
+    "ret_d60": -0.0102,
+    "csi300_ret_d60": -0.0079,
+    "ret_d120": -0.021,
+    "csi300_ret_d120": -0.0384
+  },
+  "E20250122-01": {
+    "announce_date": "2025-01-22",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2025-01-23",
+    "baseline_date": "2025-01-22",
+    "baseline_close": 3213.624,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.787528+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2025-01-23",
+        "end_close": 3230.164,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2025-02-06",
+        "end_close": 3270.659,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2025-02-27",
+        "end_close": 3388.062,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2025-04-25",
+        "end_close": 3295.06,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2025-07-24",
+        "end_close": 3605.727,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0051,
+    "csi300_ret_d1": 0.0018,
+    "ret_d5": 0.0177,
+    "csi300_ret_d5": 0.0121,
+    "ret_d20": 0.0543,
+    "csi300_ret_d20": 0.0451,
+    "ret_d60": 0.0253,
+    "csi300_ret_d60": -0.0026,
+    "ret_d120": 0.122,
+    "csi300_ret_d120": 0.0927
+  },
+  "E20250407-01": {
+    "announce_date": "2025-04-07",
+    "announce_timing": "intraday",
+    "reaction_day_0": "2025-04-07",
+    "baseline_date": "2025-04-03",
+    "baseline_close": 3342.008,
+    "intraday_flag": true,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20250407-02",
+      "E20250408-01",
+      "E20250507-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.787528+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2025-04-07",
+        "end_close": 3096.576,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2025-04-11",
+        "end_close": 3238.227,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2025-05-07",
+        "end_close": 3342.665,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2025-07-03",
+        "end_close": 3461.151,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2025-09-25",
+        "end_close": 3853.302,
+        "reason": null
+      }
+    },
+    "notes": "盘中公布，首日表现包含公布前时段",
+    "ret_d1": -0.0734,
+    "csi300_ret_d1": -0.0705,
+    "ret_d5": -0.0311,
+    "csi300_ret_d5": -0.0287,
+    "ret_d20": 0.0002,
+    "csi300_ret_d20": -0.0077,
+    "ret_d60": 0.0357,
+    "csi300_ret_d60": 0.0276,
+    "ret_d120": 0.153,
+    "csi300_ret_d120": 0.1896
+  },
+  "E20250407-02": {
+    "announce_date": "2025-04-07",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2025-04-08",
+    "baseline_date": "2025-04-07",
+    "baseline_close": 3096.576,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20250407-01",
+      "E20250408-01",
+      "E20250507-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.787528+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2025-04-08",
+        "end_close": 3145.549,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2025-04-14",
+        "end_close": 3262.808,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2025-05-08",
+        "end_close": 3351.996,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2025-07-04",
+        "end_close": 3472.319,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2025-09-26",
+        "end_close": 3828.106,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0158,
+    "csi300_ret_d1": 0.0171,
+    "ret_d5": 0.0537,
+    "csi300_ret_d5": 0.0473,
+    "ret_d20": 0.0825,
+    "csi300_ret_d20": 0.0734,
+    "ret_d60": 0.1213,
+    "csi300_ret_d60": 0.1094,
+    "ret_d120": 0.2362,
+    "csi300_ret_d120": 0.2676
+  },
+  "E20250408-01": {
+    "announce_date": "2025-04-08",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2025-04-09",
+    "baseline_date": "2025-04-08",
+    "baseline_close": 3145.549,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20250407-01",
+      "E20250407-02",
+      "E20250507-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.787528+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2025-04-09",
+        "end_close": 3186.81,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2025-04-15",
+        "end_close": 3267.662,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2025-05-09",
+        "end_close": 3341.999,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2025-07-07",
+        "end_close": 3473.127,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2025-09-29",
+        "end_close": 3862.532,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0131,
+    "csi300_ret_d1": 0.0099,
+    "ret_d5": 0.0388,
+    "csi300_ret_d5": 0.0303,
+    "ret_d20": 0.0625,
+    "csi300_ret_d20": 0.0535,
+    "ret_d60": 0.1041,
+    "csi300_ret_d60": 0.0861,
+    "ret_d120": 0.2279,
+    "csi300_ret_d120": 0.2655
+  },
+  "E20250425-01": {
+    "announce_date": "2025-04-25",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2025-04-28",
+    "baseline_date": "2025-04-25",
+    "baseline_close": 3295.06,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20250407-01",
+      "E20250407-02",
+      "E20250408-01",
+      "E20250507-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.787528+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2025-04-28",
+        "end_close": 3288.415,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2025-05-07",
+        "end_close": 3342.665,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2025-05-28",
+        "end_close": 3339.932,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2025-07-24",
+        "end_close": 3605.727,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2025-10-24",
+        "end_close": 3950.312,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": -0.002,
+    "csi300_ret_d1": -0.0014,
+    "ret_d5": 0.0144,
+    "csi300_ret_d5": 0.0118,
+    "ret_d20": 0.0136,
+    "csi300_ret_d20": 0.013,
+    "ret_d60": 0.0943,
+    "csi300_ret_d60": 0.0956,
+    "ret_d120": 0.1989,
+    "csi300_ret_d120": 0.2307
+  },
+  "E20250507-01": {
+    "announce_date": "2025-05-07",
+    "announce_timing": "pre_market",
+    "reaction_day_0": "2025-05-07",
+    "baseline_date": "2025-05-06",
+    "baseline_close": 3316.114,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20250407-01",
+      "E20250407-02",
+      "E20250408-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.787528+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2025-05-07",
+        "end_close": 3342.665,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2025-05-13",
+        "end_close": 3374.871,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2025-06-04",
+        "end_close": 3376.203,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2025-07-30",
+        "end_close": 3615.717,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2025-10-30",
+        "end_close": 3986.901,
+        "reason": null
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.008,
+    "csi300_ret_d1": 0.0061,
+    "ret_d5": 0.0177,
+    "csi300_ret_d5": 0.023,
+    "ret_d20": 0.0181,
+    "csi300_ret_d20": 0.0158,
+    "ret_d60": 0.0903,
+    "csi300_ret_d60": 0.09,
+    "ret_d120": 0.2023,
+    "csi300_ret_d120": 0.2367
+  },
+  "E20250725-01": {
+    "announce_date": "2025-07-25",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2025-07-28",
+    "baseline_date": "2025-07-25",
+    "baseline_close": 3593.655,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.788526+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2025-07-28",
+        "end_close": 3597.937,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2025-08-01",
+        "end_close": 3559.952,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2025-08-22",
+        "end_close": 3825.759,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2025-10-27",
+        "end_close": 3996.945,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2026-01-21",
+        "end_close": 4116.94,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0012,
+    "csi300_ret_d1": 0.0021,
+    "ret_d5": -0.0094,
+    "csi300_ret_d5": -0.0175,
+    "ret_d20": 0.0646,
+    "csi300_ret_d20": 0.0608,
+    "ret_d60": 0.1122,
+    "csi300_ret_d60": 0.1427,
+    "ret_d120": 0.1456,
+    "csi300_ret_d120": 0.1444
+  },
+  "E20251027-01": {
+    "announce_date": "2025-10-27",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2025-10-28",
+    "baseline_date": "2025-10-27",
+    "baseline_close": 3996.945,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.788526+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2025-10-28",
+        "end_close": 3988.224,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2025-11-03",
+        "end_close": 3976.521,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2025-11-24",
+        "end_close": 3836.766,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2026-01-21",
+        "end_close": 4116.94,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2026-04-24",
+        "end_close": 4079.9,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": -0.0022,
+    "csi300_ret_d1": -0.0051,
+    "ret_d5": -0.0051,
+    "csi300_ret_d5": -0.0133,
+    "ret_d20": -0.0401,
+    "csi300_ret_d20": -0.0568,
+    "ret_d60": 0.03,
+    "csi300_ret_d60": 0.0015,
+    "ret_d120": 0.0208,
+    "csi300_ret_d120": 0.0113
+  },
+  "E20260114-01": {
+    "announce_date": "2026-01-14",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2026-01-15",
+    "baseline_date": "2026-01-14",
+    "baseline_close": 4126.093,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.788526+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2026-01-15",
+        "end_close": 4112.601,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2026-01-21",
+        "end_close": 4116.94,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2026-02-11",
+        "end_close": 4131.985,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2026-04-17",
+        "end_close": 4051.425,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2026-07-16",
+        "end_close": 3882.413,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": -0.0033,
+    "csi300_ret_d1": 0.002,
+    "ret_d5": -0.0022,
+    "csi300_ret_d5": -0.004,
+    "ret_d20": 0.0014,
+    "csi300_ret_d20": -0.0059,
+    "ret_d60": -0.0181,
+    "csi300_ret_d60": -0.0028,
+    "ret_d120": -0.0591,
+    "csi300_ret_d120": -0.0092
+  },
+  "E20260116-01": {
+    "announce_date": "2026-01-16",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2026-01-19",
+    "baseline_date": "2026-01-16",
+    "baseline_close": 4101.913,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20260114-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.788526+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2026-01-19",
+        "end_close": 4114.0,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2026-01-23",
+        "end_close": 4136.164,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2026-02-13",
+        "end_close": 4082.073,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2026-04-21",
+        "end_close": 4085.077,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2026-07-20",
+        "end_close": 3796.281,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0029,
+    "csi300_ret_d1": 0.0005,
+    "ret_d5": 0.0084,
+    "csi300_ret_d5": -0.0062,
+    "ret_d20": -0.0048,
+    "csi300_ret_d20": -0.0151,
+    "ret_d60": -0.0041,
+    "csi300_ret_d60": 0.0076,
+    "ret_d120": -0.0745,
+    "csi300_ret_d120": -0.0282
+  },
+  "E20260306-01": {
+    "announce_date": "2026-03-06",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2026-03-09",
+    "baseline_date": "2026-03-06",
+    "baseline_close": 4124.194,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.788526+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2026-03-09",
+        "end_close": 4096.602,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2026-03-13",
+        "end_close": 4095.449,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2026-04-03",
+        "end_close": 3880.097,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2026-06-04",
+        "end_close": 4057.781,
+        "reason": null
+      },
+      "120": {
+        "end_date": "2026-08-28",
+        "end_close": 3952.179,
+        "reason": null
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": -0.0067,
+    "csi300_ret_d1": -0.0097,
+    "ret_d5": -0.007,
+    "csi300_ret_d5": 0.0019,
+    "ret_d20": -0.0592,
+    "csi300_ret_d20": -0.0471,
+    "ret_d60": -0.0161,
+    "csi300_ret_d60": 0.0524,
+    "ret_d120": -0.0417,
+    "csi300_ret_d120": -0.011
+  },
+  "E20260617-01": {
+    "announce_date": "2026-06-17",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2026-06-18",
+    "baseline_date": "2026-06-17",
+    "baseline_close": 4108.076,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.788526+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2026-06-18",
+        "end_close": 4090.481,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2026-06-25",
+        "end_close": 4120.281,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2026-07-16",
+        "end_close": 3882.413,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2026-09-10",
+        "end_close": 3934.404,
+        "reason": null
+      },
+      "120": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": -0.0043,
+    "csi300_ret_d1": 0.0021,
+    "ret_d5": 0.003,
+    "csi300_ret_d5": 0.018,
+    "ret_d20": -0.0549,
+    "csi300_ret_d20": -0.0472,
+    "ret_d60": -0.0423,
+    "csi300_ret_d60": -0.0777,
+    "ret_d120": null,
+    "csi300_ret_d120": null
+  },
+  "E20260719-01": {
+    "announce_date": "2026-07-19",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2026-07-20",
+    "baseline_date": "2026-07-17",
+    "baseline_close": 3764.155,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20260719-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.789523+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2026-07-20",
+        "end_close": 3796.281,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2026-07-24",
+        "end_close": 3814.198,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2026-08-14",
+        "end_close": 3927.176,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2026-10-19",
+        "end_close": 3730.92,
+        "reason": null
+      },
+      "120": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0085,
+    "csi300_ret_d1": 0.0153,
+    "ret_d5": 0.0133,
+    "csi300_ret_d5": 0.0265,
+    "ret_d20": 0.0433,
+    "csi300_ret_d20": 0.0302,
+    "ret_d60": -0.0088,
+    "csi300_ret_d60": -0.0783,
+    "ret_d120": null,
+    "csi300_ret_d120": null
+  },
+  "E20260719-02": {
+    "announce_date": "2026-07-19",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2026-07-20",
+    "baseline_date": "2026-07-17",
+    "baseline_close": 3764.155,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20260719-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.790521+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2026-07-20",
+        "end_close": 3796.281,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2026-07-24",
+        "end_close": 3814.198,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2026-08-14",
+        "end_close": 3927.176,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2026-10-19",
+        "end_close": 3730.92,
+        "reason": null
+      },
+      "120": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      }
+    },
+    "notes": "",
+    "ret_d1": 0.0085,
+    "csi300_ret_d1": 0.0153,
+    "ret_d5": 0.0133,
+    "csi300_ret_d5": 0.0265,
+    "ret_d20": 0.0433,
+    "csi300_ret_d20": 0.0302,
+    "ret_d60": -0.0088,
+    "csi300_ret_d60": -0.0783,
+    "ret_d120": null,
+    "csi300_ret_d120": null
+  },
+  "E20260720-01": {
+    "announce_date": "2026-07-20",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2026-07-21",
+    "baseline_date": "2026-07-20",
+    "baseline_close": 3796.281,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20260719-01",
+      "E20260719-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.790521+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2026-07-21",
+        "end_close": 3864.367,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2026-07-27",
+        "end_close": 3858.245,
+        "reason": null
+      },
+      "20": {
+        "end_date": "2026-08-17",
+        "end_close": 3982.654,
+        "reason": null
+      },
+      "60": {
+        "end_date": "2026-10-20",
+        "end_close": 3735.37,
+        "reason": null
+      },
+      "120": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0179,
+    "csi300_ret_d1": 0.0306,
+    "ret_d5": 0.0163,
+    "csi300_ret_d5": 0.0226,
+    "ret_d20": 0.0491,
+    "csi300_ret_d20": 0.031,
+    "ret_d60": -0.016,
+    "csi300_ret_d60": -0.097,
+    "ret_d120": null,
+    "csi300_ret_d120": null
+  },
+  "E20261019-01": {
+    "announce_date": "2026-10-19",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2026-10-20",
+    "baseline_date": "2026-10-19",
+    "baseline_close": 3730.92,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20261102-01",
+      "E20261102-02",
+      "E20261103-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.790521+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2026-10-20",
+        "end_close": 3735.37,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2026-10-26",
+        "end_close": 3697.52,
+        "reason": null
+      },
+      "20": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      },
+      "60": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      },
+      "120": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0012,
+    "csi300_ret_d1": -0.0054,
+    "ret_d5": -0.009,
+    "csi300_ret_d5": -0.017,
+    "ret_d20": null,
+    "csi300_ret_d20": null,
+    "ret_d60": null,
+    "csi300_ret_d60": null,
+    "ret_d120": null,
+    "csi300_ret_d120": null
+  },
+  "E20261023-01": {
+    "announce_date": "2026-10-23",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2026-10-26",
+    "baseline_date": "2026-10-23",
+    "baseline_close": 3690.475,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20261019-01",
+      "E20261102-01",
+      "E20261102-02",
+      "E20261103-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.790521+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2026-10-26",
+        "end_close": 3697.52,
+        "reason": null
+      },
+      "5": {
+        "end_date": "2026-10-30",
+        "end_close": 3599.017,
+        "reason": null
+      },
+      "20": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      },
+      "60": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      },
+      "120": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": 0.0019,
+    "csi300_ret_d1": -0.0004,
+    "ret_d5": -0.0248,
+    "csi300_ret_d5": -0.0292,
+    "ret_d20": null,
+    "csi300_ret_d20": null,
+    "ret_d60": null,
+    "csi300_ret_d60": null,
+    "ret_d120": null,
+    "csi300_ret_d120": null
+  },
+  "E20261102-01": {
+    "announce_date": "2026-11-02",
+    "announce_timing": "unknown",
+    "reaction_day_0": "2026-11-03",
+    "baseline_date": "2026-11-02",
+    "baseline_close": 3638.031,
+    "intraday_flag": false,
+    "timing_unknown_flag": true,
+    "overlapping_event_ids": [
+      "E20261019-01",
+      "E20261102-02",
+      "E20261103-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.790521+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2026-11-03",
+        "end_close": 3608.098,
+        "reason": null
+      },
+      "5": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      },
+      "20": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      },
+      "60": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      },
+      "120": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      }
+    },
+    "notes": "时点未知，保守按下一个交易日",
+    "ret_d1": -0.0082,
+    "csi300_ret_d1": -0.002,
+    "ret_d5": null,
+    "csi300_ret_d5": null,
+    "ret_d20": null,
+    "csi300_ret_d20": null,
+    "ret_d60": null,
+    "csi300_ret_d60": null,
+    "ret_d120": null,
+    "csi300_ret_d120": null
+  },
+  "E20261102-02": {
+    "announce_date": "2026-11-02",
+    "announce_timing": "post_market",
+    "reaction_day_0": "2026-11-03",
+    "baseline_date": "2026-11-02",
+    "baseline_close": 3638.031,
+    "intraday_flag": false,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20261019-01",
+      "E20261102-01",
+      "E20261103-01"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.790521+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2026-11-03",
+        "end_close": 3608.098,
+        "reason": null
+      },
+      "5": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      },
+      "20": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      },
+      "60": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      },
+      "120": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      }
+    },
+    "notes": "",
+    "ret_d1": -0.0082,
+    "csi300_ret_d1": -0.002,
+    "ret_d5": null,
+    "csi300_ret_d5": null,
+    "ret_d20": null,
+    "csi300_ret_d20": null,
+    "ret_d60": null,
+    "csi300_ret_d60": null,
+    "ret_d120": null,
+    "csi300_ret_d120": null
+  },
+  "E20261103-01": {
+    "announce_date": "2026-11-03",
+    "announce_timing": "intraday",
+    "reaction_day_0": "2026-11-03",
+    "baseline_date": "2026-11-02",
+    "baseline_close": 3638.031,
+    "intraday_flag": true,
+    "timing_unknown_flag": false,
+    "overlapping_event_ids": [
+      "E20261019-01",
+      "E20261102-01",
+      "E20261102-02"
+    ],
+    "other_major_factors": "",
+    "data_source": "AKShare stock_zh_index_daily / Sina; raw/FETCH_LOG.md",
+    "computed_at": "2026-11-05T07:17:31.790521+00:00",
+    "window_details": {
+      "1": {
+        "end_date": "2026-11-03",
+        "end_close": 3608.098,
+        "reason": null
+      },
+      "5": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      },
+      "20": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      },
+      "60": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      },
+      "120": {
+        "end_date": null,
+        "end_close": null,
+        "reason": "行情未覆盖或窗口未完成"
+      }
+    },
+    "notes": "盘中公布，首日表现包含公布前时段",
+    "ret_d1": -0.0082,
+    "csi300_ret_d1": -0.002,
+    "ret_d5": null,
+    "csi300_ret_d5": null,
+    "ret_d20": null,
+    "csi300_ret_d20": null,
+    "ret_d60": null,
+    "csi300_ret_d60": null,
+    "ret_d120": null,
+    "csi300_ret_d120": null
+  }
+}
