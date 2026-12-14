@@ -1,0 +1,14 @@
+# Public project copy: ignores local caches, logs and generated audit artifacts.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.log
+work/
+outputs/
+data/raw/
+data/*.xlsx
+*.inspect.ndjson
